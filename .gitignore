@@ -1,0 +1,30 @@
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*~
+.cache/
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Serena cache
+.serena/cache/
+
+# Log files
+*.log
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
